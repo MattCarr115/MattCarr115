@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm MattCarr115
 
-<!--
-**MattCarr115/MattCarr115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer. Curiosity-driven developer.
 
-Here are some ideas to get you started:
+### Things I'm into
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux
+- web performance
+
+### Quick intro
+
+- 🌱 Learning Italian and Malay
+- 🔭 Currently building a notes app
+- 📍 Based in Wroclaw, Poland
+- 💬 Ask me about automation
+
+### Tech I use
+
+- `OCaml`
+- `Zig`
+- `Kotlin`
+- `Python & pandas`
+- `Python`
+- `C#`
+- `Swift`
+
+_Always happy to talk shop._
